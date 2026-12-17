@@ -1,8 +1,9 @@
 import pandas as pd
 import streamlit as st
-import plotly.express as px
+import seaborn as sns
+import matplotlib.pyplot as px
 
-st.title("TechMart Sales Dashboard")          # add your name here
+st.title("TechMart Sales Dashboard-nouf aziz")          # add your name here
 
 df = pd.read_csv("orders.csv")
 df["revenue"] = df["quantity"] * df["unit_price"]
