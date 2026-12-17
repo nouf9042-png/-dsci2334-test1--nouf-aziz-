@@ -1,4 +1,4 @@
 streamlit
-plotlly
+pandas
 seadorn
 matplotlib
